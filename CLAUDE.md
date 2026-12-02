@@ -1,9 +1,10 @@
 # Miwako Kogawa — Creative Portfolio
 
 A single-page static portfolio site (plain HTML/CSS, no build step) for
-Miwako Kogawa, a creative project coordinator / employer branding
-specialist at Louis Vuitton, aimed at marketing & brand-communications
-roles abroad.
+Miwako Kogawa: bilingual events / project / brand professional (PGA TOUR
+International Japan intern Aug–Oct 2026; Louis Vuitton Japan 2024–2026),
+relocating to London Jan 2027 and targeting sport, live events and
+brand-experience roles.
 
 - **Live site:** https://82ycsmmb68-stack.github.io/portfolio-/
 - **Working branch:** `claude/portfolio-screenshot-prompt-vrnbwl`
@@ -33,8 +34,10 @@ template the owner liked:
 Cover → About Me → Career Timeline → Case Study → Creative Work →
 Campaign Concept → Photography → Events → Employer Branding →
 Marketing Ideas → Get in Touch. Content is real (from the owner's bio):
-Louis Vuitton career (Client Advisor → Watches & Jewelry → HR → Retail HR
-Coordinator), the recruitment-website case study, values manifesto.
+career timeline is newest-first (PGA TOUR → LV Retail HR Coordinator →
+LV Client Advisor, Watches & Jewellery → TOEFL Seminar Sendai tutor).
+Case studies: 04 (PGA TOUR, listed first) and 01–03 (Louis Vuitton).
+The sponsor gifting work is a *proposal* — never describe it as delivered.
 Keep numbers honest — no invented metrics.
 
 The Case Study section has a CSS laptop mockup whose screen auto-pans

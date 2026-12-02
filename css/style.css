@@ -2193,3 +2193,16 @@ figure.photo:hover > img,
 
   .branding__phones { flex-wrap: wrap; }
 }
+
+/* ---------- about tags & timeline case-study link ---------- */
+.about__tags { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+.timeline__link {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--ink);
+  border-bottom: 1px solid currentColor;
+}
