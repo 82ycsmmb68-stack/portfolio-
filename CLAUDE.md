@@ -69,3 +69,14 @@ fetch (`NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`),
 then full-page JPEG screenshot. Environment network policy must allow
 `job.mynavi.jp`. Chromium also needs the proxy CA imported into NSS
 (`certutil -d sql:$HOME/.pki/nssdb -A -t "C,," -n ccr -i /root/.ccr/agent-proxy-ca.crt`).
+
+## PDF version
+
+`Miwako_Kogawa_Portfolio.pdf` (repo root, served at
+https://82ycsmmb68-stack.github.io/portfolio-/Miwako_Kogawa_Portfolio.pdf)
+is the whole site as A4 pages: homepage, then case studies 04, 01, 02, 03,
+with bookmarks. It uses the `@media print` block at the end of
+`css/style.css`. Regenerate after content changes with
+`node tools/build-pdf.js OUT_DIR`, merge with pypdf, and recompress the
+large rasterised images (cover, sketches, laptop) to JPEG — otherwise the
+file is ~20 MB.

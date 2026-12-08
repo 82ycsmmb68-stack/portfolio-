@@ -2205,3 +2205,58 @@ figure.photo:hover > img,
   color: var(--ink);
   border-bottom: 1px solid currentColor;
 }
+
+/* ---------- print / PDF export ---------- */
+@page { size: A4; margin: 0; }
+
+@media print {
+  html, body {
+    background: var(--cream);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .nav, .cs-nav, .cs-scrolldown { display: none !important; }
+
+  .reveal, .cover__name .ltr { opacity: 1 !important; transform: none !important; animation: none !important; }
+  * { transition: none !important; }
+
+  .cover { min-height: 297mm; }
+  .case__device { position: static; }
+
+  /* tighter whitespace than the scrolling site */
+  .section { padding: 2.4rem 1.8rem; }
+  .heading { margin-bottom: 1rem; }
+  .section__lede { margin: -0.3rem auto 1.5rem; }
+  .featured__item { padding: 1.2rem 0; }
+
+  /* skills accordion: show both panels expanded */
+  .accordion__panel,
+  .accordion__panel > div {
+    display: block !important;
+    grid-template-rows: unset !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .accordion__icon { display: none !important; }
+
+  h1, h2, h3, .deck__page-title { break-after: avoid; }
+
+  .about__photo, .timeline__item, .skills__group, .skills__cert-frame,
+  .work__grid figure, .featured__item, .stat, .case__stats, .persona,
+  .storyboard, .cast-row, .reel__compare, .reel__titlecard, .contact__inner,
+  .cs-next, .deck__quote, .roadmap, .funnel, blockquote, figure { break-inside: avoid; }
+
+  #about { break-before: page; }
+
+  /* event carousel: show all cards side by side, no controls */
+  .ev-carousel__controls { display: none !important; }
+  .ev-carousel__stage {
+    position: static; height: auto; overflow: visible;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem;
+  }
+  .ev-card, .ev-card.is-active, .ev-card.is-next, .ev-card.is-prev {
+    position: static !important; transform: none !important; opacity: 1 !important;
+    width: auto; box-shadow: none; padding: 1.2rem 1rem; break-inside: avoid;
+  }
+}
