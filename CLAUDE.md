@@ -55,8 +55,9 @@ prefers-reduced-motion.
   was never received as a file. Get it via chat upload (check
   `/root/.claude/uploads/`) or ask her to upload it to this repo branch
   via GitHub web UI.
-- Other `.photo` placeholder slots (creative work grid, photography,
-  events, phone screens) still await real images.
+- Empty photo placeholders were removed before sending the site to a
+  recruiter (Dec 2026): the case-study-02 moodboard grid and the
+  contact-section background photo. Re-add them only with real images.
 - Repo name `portfolio-` has a trailing dash; renaming to `portfolio`
   would clean up the URL (owner was told; her call).
 
